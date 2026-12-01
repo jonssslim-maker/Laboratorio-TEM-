@@ -1,0 +1,98 @@
+body{
+    margin:0;
+    background:#f5f6fa;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.header{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 2px 8px gray;
+}
+
+.logo{
+    text-align:center;
+}
+
+.logo img{
+    width: 350px;
+    padding: 10px;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.tarjeta{
+    background:white;
+    width:250px;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0px 0px 12px silver;
+}
+
+.tarjeta h3{
+    text-align:center;
+    color:#0f172a;
+}
+
+.tarjeta a{
+    display:block;
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    margin:8px 0;
+    padding:10px;
+    border-radius:5px;
+    text-align:center;
+}
+
+.tarjeta a:hover{
+    background:#1d4ed8;
+}
+
+.general{
+    width:300px;
+    margin:40px auto;
+    text-align:center;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 12px silver;
+}
+
+.general a{
+    display:block;
+    text-decoration:none;
+    background:#16a34a;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.header{
+    background:#1e293b;
+    color:white;
+    padding:20px;
+    text-align:center;
+    box-shadow:0px 2px 8px gray;
+}
+
+.banner{
+    text-align:center;
+    margin-top:20px;
+}
+
+.banner img{
+    width:180px;
+    border-radius:10px;
+}
+
+.formulario{
+    margin-top:20px;
+    text-align:center;
+}
