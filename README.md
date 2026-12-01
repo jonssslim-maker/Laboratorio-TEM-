@@ -1,0 +1,2 @@
+# Laboratorio-TEM-
+SISTEMA DE GESTION ESCOLAR
